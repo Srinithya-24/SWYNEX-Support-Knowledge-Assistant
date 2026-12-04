@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer,answer,PASS,Use account settings to request a reset.
+T02,Synthetic empty question,abstain,abstain,PASS,Question is missing. Please provide a valid question.
+T03,Privacy constraint violation,abstain,abstain,PASS,No verified answer is available.

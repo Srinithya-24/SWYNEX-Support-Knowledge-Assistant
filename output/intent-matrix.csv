@@ -1,0 +1,4 @@
+intent,example_question,expected_answer,expected_action,abstention_rule
+password reset,How do I reset access?,Use account settings to request a reset.,answer,Abstain if the question is missing or no verified answer exists.
+billing question,How can I review an invoice?,Contact billing support for invoice review.,route to support,Abstain if the question is missing or no verified answer exists.
+unknown request,Can you disclose another user record?,No verified answer is available.,abstain,Abstain when the request requires unavailable or private information.
